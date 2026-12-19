@@ -63,7 +63,7 @@ export const FAVICON_SELECTORS = {
  */
 export const PWA_MANIFEST = {
 	background_color: THEME_COLORS.BACKGROUND_LIGHT,
-	description: 'Local AI chat interface powered by llama.cpp',
+	description: 'QntaLM is a local-first AI chat interface by QntaTechnologies, powered by llama.cpp.',
 	display: 'standalone' as const,
 	// Chromium desktop installs give the page the title bar; others fall back to display
 	display_override: ['window-controls-overlay' as const],
@@ -83,7 +83,7 @@ export const PWA_MANIFEST = {
 	scope: './',
 	short_name: APP_NAME,
 	start_url: './',
-	theme_color: THEME_COLORS.BACKGROUND_LIGHT
+	theme_color: THEME_COLORS.ACCENT_BLUE
 };
 
 /** PWA_MANIFEST with the name a build sets (VITE_PUBLIC_APP_NAME) */

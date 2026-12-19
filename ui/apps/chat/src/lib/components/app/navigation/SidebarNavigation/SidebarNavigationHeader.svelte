@@ -22,7 +22,7 @@
 	let { isLogoToggle, isOnMobile, onSearch, onToggle }: Props = $props();
 
 	// the logo mark is drawn a size down; the toggle's icon takes the size of the icons under it
-	const LOGO_SIZE_CLASS = 'size-4.5 md:size-3.5';
+	const LOGO_SIZE_CLASS = 'size-8 md:size-7';
 	const TOGGLE_ICON_SIZE_CLASS = 'size-4.5 md:size-icon-md';
 
 	let logoHovered = $state(false);

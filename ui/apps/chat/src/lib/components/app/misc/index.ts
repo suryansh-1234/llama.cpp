@@ -55,10 +55,10 @@ export { default as CodeBlockActions } from './CodeBlockActions.svelte';
 /**
  * **Logo** - Application brand mark
  *
- * Inline SVG of the application logo. Accepts styling via the standard
- * `class` and `style` props and inherits color via `currentColor`.
+ * QntaLM application logo. Accepts styling via the standard
+ * `class` and `style` props.
  */
-export { Logo } from '@ggml-org/llama-ui/app/misc';
+export { default as Logo } from './QntaLogo.svelte';
 
 /** Two-line menu glyph for the phone sidebar toggle, its lower line two thirds as long. */
 export { default as MenuIcon } from './MenuIcon.svelte';
